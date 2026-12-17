@@ -137,7 +137,7 @@ Wisdom-Primary-Repo
 │   ├── 30) Pandas Module.py                  # Pandas usage demo
 │   └── 31) Matplotlib and Seaborn Module.py  # Visualization with Matplotlib/Seaborn
 │
-├── Achievements/                             # Hackathons, ideathons, career & co-curricular proofs
+├── Achievements/                             # Hackathons, Ideathons, Career & Co-Curricular Proofs
 │   ├── Campus Shark Ideathon 2026/
 │   │   ├── Award Ceremony Photographs as Team Lead.pdf
 │   │   └── Campus Shark Runner Up Rewards.pdf
