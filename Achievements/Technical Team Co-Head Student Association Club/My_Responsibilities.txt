@@ -1,0 +1,4 @@
+1) Organized “Code Cast Clash” coding competition: designed Hackerrank challenge round 1 (online) for 200+ Candidates on 13th September 2025 and coordinated round 2 (offline) on 15th September 2025 (Engineer's Day). 
+
+2) Build the website for the Student Association Club, ensuring web access to our
+events registration along with the technical team support.

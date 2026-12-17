@@ -97,14 +97,14 @@ Whether you’re a student, job-seeker or self-learner, dive in for daily practi
 
 ```text
 Wisdom-Primary-Repo
-|
-├── Python Works/                     # Python practice materials 
-│   ├── Pandas-Matplotlib-Seaborn/  
-│   ├── Practice File/  
-│   ├── test AVIFs/  
-│   ├── test CSVs/  
-│   ├── test PDFs/  
-│   ├── test Text/  
+│
+├── Python Works/                             # Python practice materials
+│   ├── Pandas, Matplotlib and Seaborn/
+│   ├── Practice File/
+│   ├── test AVIFs/
+│   ├── test CSVs/
+│   ├── test PDFs/
+│   ├── test Text/
 │   ├── 01) Cheap Calculator.py               # Basic arithmetic operations
 │   ├── 02) Greetings Sir.py                  # Simple greeting program
 │   ├── 03) Kaun Banega Crorepati.py          # Quiz-style game implementation
@@ -137,42 +137,64 @@ Wisdom-Primary-Repo
 │   ├── 30) Pandas Module.py                  # Pandas usage demo
 │   └── 31) Matplotlib and Seaborn Module.py  # Visualization with Matplotlib/Seaborn
 │
-├── Hackathons/                       # Hackathon Proofs and Works
-|   ├── Internal SIH Eurekathon 2024/
-│      ├── Beach_Dataset_Final.csv
-│      ├── Eurethon_2k24_Result.pdf
-│      ├── SIH_Certification.jpg
-│      ├── Smart_India_Hackathon.7z
-│      └── Smart_India_Hackathon_ML_Model_Final.ipynb
-|   └── Cognizant Technoverse Hackathon 2026/
-│      ├── Round_1_Qualified_Proof.pdf
-│      ├── Only_3_Teams_From_Campus_Selected_[12 Students].xlsx
-│      ├── ArthaSync_Cognizant_Optimized.html
-│      └── ArthaSync_Idea_Submission.pdf
-|
-├── SQL Works/                        # SQL Files
-│   ├── Notes/  
-│   ├── Problems/  
-│   ├── Solutions/  
+├── Achievements/                             # Hackathons, ideathons, career & co-curricular proofs
+│   ├── Campus Shark Ideathon 2026/
+│   │   ├── Award Ceremony Photographs as Team Lead.pdf
+│   │   └── Campus Shark Runner Up Rewards.pdf
+│   ├── Cogizant Technoverse Hackathon 2026/
+│   │   ├── ArthaSync_Cognizant_Optimized.html
+│   │   ├── ArthaSync_Idea_Submission.pdf
+│   │   ├── Only_3_Teams_From_Campus_Selected_[12 Students].pdf
+│   │   ├── Only_3_Teams_From_Campus_Selected_[12 Students].xlsx
+│   │   └── Round_1_Qualified_Proof.pdf
+│   ├── Eureka Zonal Round National Entrepreneurship Challenge 2026/
+│   │   ├── Eureka Zonal Sapthagiri COE Bengaluru.pdf
+│   │   └── Startup Selection Email Eureka Zonals.PDF
+│   ├── Internal SIH Eurekathon 2024/
+│   │   ├── Beach_Dataset_Final.csv
+│   │   ├── Eurethon_2k24_Result.pdf
+│   │   ├── SIH_Certification.jpg
+│   │   ├── Smart_India_Hackathon.7z
+│   │   └── Smart_India_Hackathon_ML_Model_Final.ipynb
+│   ├── Internship at Inno AI Labs LLP - Project CardiVexa Analytics/
+│   │   ├── Kratu_Gautam_Final_Internship_Gray_Book.pdf
+│   │   └── Kratu_Gautam_Internship_Completion_Certificate.pdf
+│   ├── MSME 6.0 Ideathon 2026/
+│   │   └── MSME 6.0 Phase 1 Shortlisting of Ideas.PDF
+│   ├── National Qualifier Test Examination - TCS/
+│   │   ├── TCS Notion Psychological Test.pdf
+│   │   └── TCS NQT Results - Programming 100%.pdf
+│   ├── Networking Arena Startup Pitch IIT Bombay - Project Digivyapar/
+│   │   └── IIT_Bombay_Networking_Arena_Startup_Pitch.pdf
+│   ├── Specialist Programmer Level 1 - Infosys [My Offer Letter]/
+│   │   └── Round 1 Results - Round 2 Results - Department Poster.pdf
+│   └── Technical Team Co-Head Student Association Club/
+│       ├── Code_Cast_Clash_2025.jpeg
+│       ├── My_Responsibilities.txt
+│       └── Technical_Team_Co-Head_Offer_Email.pdf
+│
+├── SQL Works/                                # SQL Files
+│   ├── Notes/
+│   ├── Problems/
+│   ├── Solutions/
 │   └── SQL-Practice/
-|
-├── Co-Curricular Activities/         # Co Curricular Activities Proof
-│   ├── IIT_Bombay_Networking_Arena_Startup_Pitch.pdf  
-│   └── Technical_Team_Co-Head_Offer_Email.pdf
-|
-├── NoSQL Works/                      # NoSQL Files
-│   ├── MongoDB/  
-│   ├── RedisDB/  
+│
+├── NoSQL Works/                              # NoSQL Files
+│   ├── MongoDB/
+│   ├── RedisDB/
 │   └── Neo4JDB/
 │
-├── Certificates/                     # Certifications in Various Formats
-│   ├── Images/  
+├── Certifications/                           # Certifications in Various Formats
+│   ├── Images/
 │   └── PDFs/
-|
-├── .github/                          # CI workflows, issue/pr templates
-├── SECURITY.md                       # Security policy
-├── Demo Imgs                         # Demonstrative Images
-└── README.md                         # This File
+│
+├── .github/                                  # Funding config and issue templates
+│   ├── ISSUE_TEMPLATE/
+│   └── FUNDING.yml
+│
+├── Demo Imgs/                                # Demonstrative Images
+├── SECURITY.md                               # Security policy
+└── README.md                                 # This File
 ```
 
 ---
