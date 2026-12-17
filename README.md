@@ -242,16 +242,17 @@ Wisdom-Primary-Repo
 4. Push (git push origin feat/YourTopic) & open a PR
 
 ---
+<a id="-certi"></a>
 ## ©️ Certifications
 
-| 🎯 Category | 🏅 Certification | 🔍 Specialization | 📜 Credential |
+| **🎯 CATEGORY** | **🏅 CERTIFICATION** | **🔍 SPECIALIZATION** | **📜 CREDENTIAL** |
 |:---:|:---|:---|:---:|
 | 🐍 **Python** | Python Programming | Programming & Development | [🏆 View Certificate](Certifications/Images/Python_Programming.jpg) |
-| 🧠 **GeeksforGeeks** | Aptitude and Reasoning | Logical & Analytical Thinking | [🏆 View Certificate](Certifications/Images/Aptitude_and_Reasoning.jpg) |
-| 🧠 **GeeksforGeeks** | Computer Science Core Subjects | Computer Science Fundamentals | [🏆 View Certificate](Certifications/Images/Computer_Science_Core_Subjects.jpg) |
-| 🧠 **GeeksforGeeks** | TCS NQT Preparation | Placement Preparation | [🏆 View Certificate](Certifications/Images/TCS_NQT_Preparation.jpg) |
-| 🧠 **GeeksforGeeks** | Data Structures and Algorithms (GFG 160 Sheet) | DSA & Problem Solving | [🏆 View Certificate](<Certifications/Images/Data_Structures_and_Algorithms_[%20GFG%20160%20Sheet%20].jpg>) |
-| 🧠 **GeeksforGeeks** | Summer Training | Technical Training | [🏆 View Certificate](Certifications/Images/Summer_Training_GeeksforGeeks.jpg) |
+| 🔰 **GeeksforGeeks** | Aptitude and Reasoning | Logical & Analytical Thinking | [🏆 View Certificate](Certifications/Images/Aptitude_and_Reasoning.jpg) |
+| 🔰 **GeeksforGeeks** | Computer Science Core Subjects | Computer Science Fundamentals | [🏆 View Certificate](Certifications/Images/Computer_Science_Core_Subjects.jpg) |
+| 🔰 **GeeksforGeeks** | TCS NQT Preparation | Placement Preparation | [🏆 View Certificate](Certifications/Images/TCS_NQT_Preparation.jpg) |
+| 🔰 **GeeksforGeeks** | Data Structures and Algorithms (GFG 160 Sheet) | DSA & Problem Solving | [🏆 View Certificate](<Certifications/Images/Data_Structures_and_Algorithms_[%20GFG%20160%20Sheet%20].jpg>) |
+| 🔰 **GeeksforGeeks** | Summer Training | Technical Training | [🏆 View Certificate](Certifications/Images/Summer_Training_GeeksforGeeks.jpg) |
 | 🎓 **NPTEL** | Effective Writing | Professional Communication | [🏆 View Certificate](Certifications/Images/Effective_Writing.jpg) |
 | 🎓 **NPTEL** | Enhancing Soft Skills and Personality | Personal & Professional Development | [🏆 View Certificate](Certifications/Images/Enhancing_Soft_Skills_and_Personality.jpg) |
 | 🎓 **NPTEL** | Sustainable Happiness | Personal Well-being | [🏆 View Certificate](Certifications/Images/Sustainable_Happiness.jpg) |
@@ -259,9 +260,9 @@ Wisdom-Primary-Repo
 | 🗄️ **Database Systems** | MongoDB NoSQL | Document Databases | [🏆 View Certificate](Certifications/Images/MongoDB_NoSQL.jpg) |
 | 🗄️ **Database Systems** | Neo4j NoSQL | Graph Databases | [🏆 View Certificate](Certifications/Images/Neo4JDB_NoSQL.jpg) |
 | 🗄️ **Database Systems** | Redis NoSQL | Key-Value Databases | [🏆 View Certificate](Certifications/Images/RedisDB_NoSQL.jpg) |
-| 🌍 **Beyond Technology** | Blood Donation | Social Responsibility | [🏆 View Certificate](Certifications/Images/Blood_Donation.jpg) |
-| 🌍 **Beyond Technology** | Learning How to Learn | Learning & Self-Development | [🏆 View Certificate](Certifications/Images/Learning_How_to_Learn.jpg) |
-| 🌍 **Beyond Technology** | MMGEIS Registration | Participation & Engagement | [🏆 View Certificate](Certifications/Images/MMGEIS_Registration.jpg) |
+| 🌍 **Beyond Software Development** | Blood Donation | Social Responsibility | [🏆 View Certificate](Certifications/Images/Blood_Donation.jpg) |
+| 🌍 **Beyond Software Development** | Learning How to Learn | Learning & Self-Development | [🏆 View Certificate](Certifications/Images/Learning_How_to_Learn.jpg) |
+| 🌍 **Beyond Software Development** | MMGEIS Registration | Participation & Engagement | [🏆 View Certificate](Certifications/Images/MMGEIS_Registration.jpg) |
 
 ---
 ## 📜 License
