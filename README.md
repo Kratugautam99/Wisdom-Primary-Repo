@@ -66,7 +66,8 @@
 - [📂 Directory Structure](#-structure)  
 - [⚙️ Installation](#️-installation)  
 - [▶️ Usage](#️-usage)  
-- [🤝 Contributing](#-contributing)  
+- [🤝 Contributing](#-contributing)
+- [©️ Certifications](#-certi)  
 - [📜 License](#-license)  
 
 ---
@@ -239,6 +240,28 @@ Wisdom-Primary-Repo
 2. Create a feature branch (git checkout -b feat/YourTopic)
 3. Commit your changes (git commit -m "Add your feature")
 4. Push (git push origin feat/YourTopic) & open a PR
+
+---
+## ©️ Certifications
+
+| 🎯 Category | 🏅 Certification | 🔍 Specialization | 📜 Credential |
+|:---:|:---|:---|:---:|
+| 🐍 **Python** | Python Programming | Programming & Development | [🏆 View Certificate](Certifications/Images/Python_Programming.jpg) |
+| 🧠 **GeeksforGeeks** | Aptitude and Reasoning | Logical & Analytical Thinking | [🏆 View Certificate](Certifications/Images/Aptitude_and_Reasoning.jpg) |
+| 🧠 **GeeksforGeeks** | Computer Science Core Subjects | Computer Science Fundamentals | [🏆 View Certificate](Certifications/Images/Computer_Science_Core_Subjects.jpg) |
+| 🧠 **GeeksforGeeks** | TCS NQT Preparation | Placement Preparation | [🏆 View Certificate](Certifications/Images/TCS_NQT_Preparation.jpg) |
+| 🧠 **GeeksforGeeks** | Data Structures and Algorithms (GFG 160 Sheet) | DSA & Problem Solving | [🏆 View Certificate](<Certifications/Images/Data_Structures_and_Algorithms_[%20GFG%20160%20Sheet%20].jpg>) |
+| 🧠 **GeeksforGeeks** | Summer Training | Technical Training | [🏆 View Certificate](Certifications/Images/Summer_Training_GeeksforGeeks.jpg) |
+| 🎓 **NPTEL** | Effective Writing | Professional Communication | [🏆 View Certificate](Certifications/Images/Effective_Writing.jpg) |
+| 🎓 **NPTEL** | Enhancing Soft Skills and Personality | Personal & Professional Development | [🏆 View Certificate](Certifications/Images/Enhancing_Soft_Skills_and_Personality.jpg) |
+| 🎓 **NPTEL** | Sustainable Happiness | Personal Well-being | [🏆 View Certificate](Certifications/Images/Sustainable_Happiness.jpg) |
+| 🗄️ **Database Systems** | Advanced Structured Query Language | Advanced SQL | [🏆 View Certificate](Certifications/Images/Advanced_Structured_Query_Language.jpg) |
+| 🗄️ **Database Systems** | MongoDB NoSQL | Document Databases | [🏆 View Certificate](Certifications/Images/MongoDB_NoSQL.jpg) |
+| 🗄️ **Database Systems** | Neo4j NoSQL | Graph Databases | [🏆 View Certificate](Certifications/Images/Neo4JDB_NoSQL.jpg) |
+| 🗄️ **Database Systems** | Redis NoSQL | Key-Value Databases | [🏆 View Certificate](Certifications/Images/RedisDB_NoSQL.jpg) |
+| 🌍 **Beyond Technology** | Blood Donation | Social Responsibility | [🏆 View Certificate](Certifications/Images/Blood_Donation.jpg) |
+| 🌍 **Beyond Technology** | Learning How to Learn | Learning & Self-Development | [🏆 View Certificate](Certifications/Images/Learning_How_to_Learn.jpg) |
+| 🌍 **Beyond Technology** | MMGEIS Registration | Participation & Engagement | [🏆 View Certificate](Certifications/Images/MMGEIS_Registration.jpg) |
 
 ---
 ## 📜 License
