@@ -140,8 +140,8 @@ Wisdom-Primary-Repo
 │
 ├── Achievements/                             # Hackathons, Ideathons, Career & Co-Curricular Proofs
 │   ├── Campus Shark Ideathon 2026/
-│   │   ├── Award Ceremony Photographs as Team Lead.pdf
-│   │   └── Campus Shark Runner Up Rewards.pdf
+│   │   ├── Award_Ceremony_Photographs_as_Team_Lead.pdf
+│   │   └── Campus_Shark_Runner_Up_Rewards.pdf
 │   ├── Cogizant Technoverse Hackathon 2026/
 │   │   ├── ArthaSync_Cognizant_Optimized.html
 │   │   ├── ArthaSync_Idea_Submission.pdf
@@ -149,8 +149,9 @@ Wisdom-Primary-Repo
 │   │   ├── Only_3_Teams_From_Campus_Selected_[12 Students].xlsx
 │   │   └── Round_1_Qualified_Proof.pdf
 │   ├── Eureka Zonal Round National Entrepreneurship Challenge 2026/
-│   │   ├── Eureka Zonal Sapthagiri COE Bengaluru.pdf
-│   │   └── Startup Selection Email Eureka Zonals.PDF
+│   │   ├── Eureka_Zonal_Sapthagiri_COE_Bengaluru.pdf
+│   │   ├── Non_Monetary_Promotional_Event_Merchandise.pdf
+│   │   └── Startup_Selection_Email_Eureka_Zonals.PDF
 │   ├── Internal SIH Eurekathon 2024/
 │   │   ├── Beach_Dataset_Final.csv
 │   │   ├── Eurethon_2k24_Result.pdf
@@ -161,14 +162,16 @@ Wisdom-Primary-Repo
 │   │   ├── Kratu_Gautam_Final_Internship_Gray_Book.pdf
 │   │   └── Kratu_Gautam_Internship_Completion_Certificate.pdf
 │   ├── MSME 6.0 Ideathon 2026/
-│   │   └── MSME 6.0 Phase 1 Shortlisting of Ideas.PDF
+│   │   └── MSME_6.0_Phase_1_Shortlisting_of_Ideas.PDF
 │   ├── National Qualifier Test Examination - TCS/
-│   │   ├── TCS Notion Psychological Test.pdf
-│   │   └── TCS NQT Results - Programming 100%.pdf
+│   │   ├── TCS_Notion_Psychological_Test.pdf
+│   │   └── TCS_NQT_Results_Programming_100%.pdf
 │   ├── Networking Arena Startup Pitch IIT Bombay - Project Digivyapar/
 │   │   └── IIT_Bombay_Networking_Arena_Startup_Pitch.pdf
-│   ├── Specialist Programmer Level 1 - Infosys [My Offer Letter]/
-│   │   └── Round 1 Results - Round 2 Results - Department Poster.pdf
+│   ├── Specialist Programmer Level 1 - Infosys [My First Offer]/
+│   │   ├── Roundwise_Results_by_College.pdf
+│   │   ├── Superset_Portal_Updates.pdf
+│   │   └── TNP_Mentioned_and_Posters.pdf
 │   └── Technical Team Co-Head Student Association Club/
 │       ├── Code_Cast_Clash_2025.jpeg
 │       ├── My_Responsibilities.txt
