@@ -263,6 +263,8 @@ Wisdom-Primary-Repo
 | 🗄️ **Database Systems** | MongoDB NoSQL | Document Databases | [🏆 View Certificate](Certifications/Images/MongoDB_NoSQL.jpg) |
 | 🗄️ **Database Systems** | Neo4j NoSQL | Graph Databases | [🏆 View Certificate](Certifications/Images/Neo4JDB_NoSQL.jpg) |
 | 🗄️ **Database Systems** | Redis NoSQL | Key-Value Databases | [🏆 View Certificate](Certifications/Images/RedisDB_NoSQL.jpg) |
+| 👨‍💻 **Unstop** | Adobe Hackathon Round 1 | Hackathon and Competition | [🏆 View Certificate](Certifications/Images/Adobe_Hackathon_Round_1.jpg) |
+| 👨‍💻 **Unstop** | Tata Crucible Quiz Participation | Hackathon and Competition | [🏆 View Certificate](Certifications/Images/Tata_Crucible_Quiz_Participation.jpg) |
 | 🌍 **Beyond Software Development** | Blood Donation | Social Responsibility | [🏆 View Certificate](Certifications/Images/Blood_Donation.jpg) |
 | 🌍 **Beyond Software Development** | Learning How to Learn | Learning & Self-Development | [🏆 View Certificate](Certifications/Images/Learning_How_to_Learn.jpg) |
 | 🌍 **Beyond Software Development** | MMGEIS Registration | Participation & Engagement | [🏆 View Certificate](Certifications/Images/MMGEIS_Registration.jpg) |
